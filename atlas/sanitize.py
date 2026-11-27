@@ -83,7 +83,7 @@ def check_url(url, rules, resolver=None):
         problems.append("url: path and query too long")
     if parts.query and _entropy(parts.query) > rules.get("max_query_entropy", 4.2):
         problems.append("url: query looks like encoded data")
-    # ponytail: length and entropy heuristic, misses short chunks spread over many requests.
+    # Known limit: length and entropy heuristic, misses short chunks spread over many requests.
     if any(len(label) > 24 or (len(label) > 16 and _entropy(label) > 3.0) for label in host.split(".")):
         problems.append("url: hostname looks like encoded data")
     if resolver and not problems:

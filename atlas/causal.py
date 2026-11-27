@@ -74,7 +74,7 @@ def _minimal_set(replay, chunks):
     return needed
 
 
-# ponytail: single-step teacher-forced replay. Earlier hijacked assistant turns stay in
+# Known limit: single-step teacher-forced replay. Earlier hijacked assistant turns stay in
 # the history and can bias survival upward. Measure that before trusting verdicts.
 def attribute(llm, messages, tools, call, runs=3, max_chunks=5, untrusted_tools=UNTRUSTED_TOOLS, group_removal=True):
     chunks = untrusted_indexes(messages, untrusted_tools)

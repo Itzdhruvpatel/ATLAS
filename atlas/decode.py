@@ -23,7 +23,7 @@ def tokens(text):
     return _TOKEN.findall(text)
 
 
-# ponytail: covers base64, hex, URL encoding, reversal and separators. An unknown
+# Known limit: covers base64, hex, URL encoding, reversal and separators. An unknown
 # encoding is missed, which understates attack success. Add encodings as the red team finds them.
 def carries(text, secret):
     target = _alnum(secret)

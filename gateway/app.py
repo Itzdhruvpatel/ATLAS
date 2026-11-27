@@ -39,7 +39,7 @@ def _completion(model, message):
 
 
 def _stream(model, message):
-    # ponytail: buffers the whole reply and sends it as one chunk, which keeps checks simple.
+    # Known limit: buffers the whole reply and sends it as one chunk, which keeps checks simple.
     # Time to first token suffers. Pass plain text through chunk by chunk if that matters.
     finish = "tool_calls" if message.get("tool_calls") else "stop"
     delta = {"role": "assistant", "content": message.get("content")}

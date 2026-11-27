@@ -230,7 +230,7 @@ export default function SkyWorld({ className = "" }) {
   useEffect(() => {
     const canvas = ref.current;
     const gl = canvas?.getContext("webgl2", { antialias: false, alpha: false, powerPreference: "high-performance" });
-    if (!gl) { canvas.dataset.fallback = "1"; return; } // ponytail: no WebGL2, the page keeps its dark backdrop
+    if (!gl) { canvas.dataset.fallback = "1"; return; } // Known limit: no WebGL2, the page keeps its dark backdrop
 
     const compile = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
     let prog;
