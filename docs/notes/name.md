@@ -17,8 +17,8 @@ ATLAS stays the codename. The public name has to change before the PyPI release,
 | agentmoat | taken | taken | 7 |
 | keelgate | taken | free | 1 |
 
-Domains not checked yet.
+On 28 Nov 2026, provguard.com, provguard.dev and provguard.io had no DNS records, which suggests nobody has registered them. A registrar check is still needed.
 
 ## Decision
 
-Pending. Dhruv picks the name.
+**provguard**, chosen 28 Nov 2026. It names what the firewall checks: the provenance of every destination. ATLAS stays the codename until the Phase 3 PyPI release, when the package, CLI and repo take the new name.
